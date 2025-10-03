@@ -1,0 +1,2 @@
+# masalalar
+algaritm masalalar yechimi
